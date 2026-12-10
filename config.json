@@ -19,8 +19,8 @@
     "ignoreCommand": []
   },
   "adminBot": [
-    "100093517646674",
-    "61587381567779",
+    "61597227720286",
+    "61597227720286",
     ""
   ],
   "reactUnsend": {
@@ -32,8 +32,8 @@
   "whiteListMode": {
     "enable": false,
     "whiteListIds": [
-      "61587381567779",
-      "100093517646674"
+      "61597227720286",
+      "61597227720286"
     ],
     "notes": "If enabled, only IDs in whiteListIds can use the bot."
   },
